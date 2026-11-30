@@ -13,6 +13,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap"
     />
+    <meta name="theme-color" content="#0b0d10" />
+    <script src="../js/theme.js"></script>
     <link rel="stylesheet" href="../css/style.css" />
     <script src="../js/scripts.js" defer></script>
   </head>
@@ -20,10 +22,19 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="brand" href="../index.html">
+        <a class="brand" href="../index.html" aria-label="Portfolio home">
           <span class="brand-mark" aria-hidden="true">NV</span>
         </a>
         <nav aria-label="Main navigation">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            title="Switch to light theme"
+            hidden
+          >
+            <span class="theme-icon" aria-hidden="true">☀</span>
+          </button>
           <button
             class="menu-toggle"
             type="button"
@@ -80,9 +91,62 @@
         class="shell section-space case-studies"
         aria-label="Project case studies"
       >
+        <div class="filter-toolbar" hidden>
+          <div class="filter-buttons" role="group" aria-label="Filter projects">
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All projects
+            </button>
+
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="ai"
+              aria-pressed="false"
+            >
+              AI
+            </button>
+
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="fullstack"
+              aria-pressed="false"
+            >
+              Full-stack
+            </button>
+
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="desktop"
+              aria-pressed="false"
+            >
+              Desktop
+            </button>
+
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="blockchain"
+              aria-pressed="false"
+            >
+              Blockchain
+            </button>
+          </div>
+
+          <p class="filter-count" role="status" aria-live="polite">
+            4 projects
+          </p>
+        </div>
+
         <!-- LOCALMIND -->
 
-        <article class="case-study" id="localmind">
+        <article class="case-study" id="localmind" data-category="ai desktop">
           <div class="project-cover cover-localmind" aria-hidden="true">
             <span class="project-number">PROJECT / 01</span>
             <span class="project-symbol">LM.</span>
@@ -141,7 +205,7 @@
 
         <!-- AI ATLAS -->
 
-        <article class="case-study" id="ai-atlas">
+        <article class="case-study" id="ai-atlas" data-category="ai fullstack">
           <div class="project-cover cover-atlas" aria-hidden="true">
             <span class="project-number">PROJECT / 02</span>
             <span class="project-symbol">AI.</span>
@@ -191,7 +255,11 @@
 
         <!-- YOUTUBE AI -->
 
-        <article class="case-study" id="youtube-ai">
+        <article
+          class="case-study"
+          id="youtube-ai"
+          data-category="ai fullstack"
+        >
           <div class="project-cover cover-youtube" aria-hidden="true">
             <span class="project-number">PROJECT / 03</span>
             <span class="project-symbol">YT.</span>
@@ -237,7 +305,7 @@
 
         <!-- BLOCKCHAIN -->
 
-        <article class="case-study" id="blockchain">
+        <article class="case-study" id="blockchain" data-category="blockchain">
           <div class="project-cover cover-blockchain" aria-hidden="true">
             <span class="project-number">PROJECT / 04</span>
             <span class="project-symbol">0x.</span>
