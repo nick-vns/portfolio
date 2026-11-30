@@ -6,7 +6,7 @@ automation and blockchain development.
 
 ## Live Website
 
-https://nick-vns.github.io/portfolio/
+https://nikitavostrikov.com/
 
 ## Featured Projects
 
