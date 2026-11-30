@@ -1814,10 +1814,52 @@ ul {
 
 @media (max-width: 900px) {
 
+  .case-studies {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .case-study {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
   .case-study .project-preview {
-    aspect-ratio: 16 / 10;
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: auto;
+
+    padding: 16px;
+
     border-right: 0;
     border-bottom: 1px solid var(--border);
+  }
+
+  .case-study .project-preview img {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+
+    object-fit: contain;
+    transform: none;
+  }
+
+}
+
+@media (max-width: 639px) {
+
+  .case-study .project-preview {
+    padding: 10px;
+  }
+
+  .case-study .project-preview img {
+    border-radius: 8px;
   }
 
 }
@@ -1975,6 +2017,32 @@ ul {
 
   .site-menu a {
     padding-inline: 14px;
+  }
+
+}
+
+/* Responsive homepage project images */
+
+@media (max-width: 639px) {
+
+  .featured-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card .project-preview {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    padding: 12px;
+  }
+
+  .project-card .project-preview img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    transform: none;
   }
 
 }
