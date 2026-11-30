@@ -1,37 +1,78 @@
-# Nick Vostrikov | Developer Portfolio
+# Software Engineering Portfolio
 
-A four-page portfolio featuring selected web, mobile, and API projects, a technical skills overview, a résumé you can view in your browser, and direct contact links.
+A responsive personal portfolio showcasing software engineering,
+artificial intelligence, full-stack applications, desktop software,
+automation and blockchain development.
 
-[View the portfolio on GitHub Pages](https://nick-vns.github.io/portfolio/).
+## Live Website
 
-## Stack
+https://nick-vns.github.io/portfolio/
 
-- Semantic HTML5 and CSS3 with shared design tokens, Grid, and Flexbox
-- Bootstrap 5.0.2 CSS, loaded from jsDelivr with subresource integrity
-- Vanilla JavaScript for the responsive navigation
-- Static hosting on GitHub Pages
+## Featured Projects
 
-## Local development
+- LocalMind — Private local AI desktop application.
+- AI Atlas — AI discovery and comparison platform.
+- YouTube AI Platform — AI-assisted analytics and strategy.
+- ERC-20 Token Deployment — Smart contract engineering.
 
-From the repository root, run:
+## Features
+
+- Responsive desktop, tablet and mobile layouts.
+- Persistent light and dark themes.
+- Accessible responsive navigation.
+- Scroll-triggered animations.
+- Project category filtering.
+- Technical project presentations.
+- Resume and professional contact information.
+- One-click email copying.
+- Reduced-motion support.
+
+## Technology Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- CSS Grid and Flexbox
+- GitHub Pages
+
+No frontend framework, backend server or database is required.
+
+## Local Development
+
+From the repository root:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Visit [localhost:8000](http://localhost:8000/). No dependency installation or build step is required.
+Open http://localhost:8000/
 
-- `index.html` introduces Nick and highlights CinemaFlix React and Meet App.
-- `nav/work.html` contains the full project gallery and links to the source and available demos.
-- `nav/about.html` contains the background, skills, and résumé.
-- `nav/contact.html` opens a visitor’s email client through a `mailto:` link and lists professional profiles.
+## Project Structure
 
-Optimized gallery images are served from `img/`. The original image files are retained alongside them.
+```text
+portfolio/
+├── css/
+│   └── style.css
+├── img/
+├── js/
+│   ├── scripts.js
+│   └── theme.js
+├── nav/
+│   ├── about.html
+│   ├── contact.html
+│   └── work.html
+├── index.html
+└── README.md
+```
 
 ## Deployment
 
-GitHub Pages serves the repository root as a static site. To configure branch publishing, choose **Deploy from a branch** under **Settings → Pages**, select the publishing branch, and choose **/(root)**. All internal URLs are relative, so assets and navigation work under the GitHub Pages `/portfolio/` path.
+The website is hosted through GitHub Pages.
 
-## Project link maintenance
+All internal links and assets use relative paths to support
+deployment under the /portfolio/ URL.
 
-- TODO: Add a deployment or documentation link for the CinemaFlix API when a working public URL is available. The previous Heroku documentation URL returns 404.
+## Accessibility
+
+The portfolio supports keyboard navigation, semantic HTML,
+visible focus indicators and reduced-motion preferences.

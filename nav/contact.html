@@ -13,6 +13,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap"
     />
+    <meta name="theme-color" content="#0b0d10" />
+    <script src="../js/theme.js"></script>
     <link rel="stylesheet" href="../css/style.css" />
     <script src="../js/scripts.js" defer></script>
   </head>
@@ -20,10 +22,19 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="brand" href="../index.html">
+        <a class="brand" href="../index.html" aria-label="Portfolio home">
           <span class="brand-mark" aria-hidden="true">NV</span>
         </a>
         <nav aria-label="Main navigation">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            title="Switch to light theme"
+            hidden
+          >
+            <span class="theme-icon" aria-hidden="true">☀</span>
+          </button>
           <button
             class="menu-toggle"
             type="button"
@@ -83,7 +94,17 @@
               >
                 Send an email ↗
               </a>
+
+              <button
+                class="action action-outline copy-button"
+                type="button"
+                hidden
+              >
+                Copy email
+              </button>
             </div>
+
+            <p class="copy-status" role="status" aria-live="polite"></p>
 
             <a class="contact-email" href="mailto:frento981@gmail.com"> </a>
           </article>
