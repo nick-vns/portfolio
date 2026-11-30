@@ -1,131 +1,449 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Full-stack web development portfolio of Nick Vostrikov, featuring React applications, REST APIs, and mobile projects.">
-  <title>Nick Vostrikov | Full-Stack Web Developer</title>
-  <link rel="icon" type="image/png" href="img/mountain.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/scripts.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">NV</span>
-        Nick Vostrikov
-      </a>
-      <nav aria-label="Main navigation">
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>
-          Menu <span class="menu-icon" aria-hidden="true"></span>
-        </button>
-        <ul class="site-menu list-unstyled" id="site-menu">
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="nav/work.html">Work</a></li>
-          <li><a href="nav/about.html">About</a></li>
-          <li><a href="nav/contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Software development portfolio of Nick Vostrikov, featuring AI applications, full-stack platforms, automation, desktop software and blockchain engineering."
+    />
 
-  <main id="main" tabindex="-1">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="location-dot" aria-hidden="true"></span> Full-stack developer · Denver, CO</p>
-        <h1 id="hero-title">I’m Nick Vostrikov.</h1>
-        <p class="hero-headline">I build web apps and the APIs behind them.</p>
-        <p class="intro">I enjoy creating responsive interfaces, designing REST APIs, and connecting the two into applications people can use.</p>
-        <div class="actions">
-          <a class="action action-primary" href="nav/work.html">View Projects <span aria-hidden="true">→</span></a>
-          <a class="action action-outline" href="nav/contact.html">Contact Me</a>
-        </div>
+    <meta name="theme-color" content="#0b0d10" />
+
+    <title>Nikita | Software Engineer</title>
+    <link rel="icon" type="image/png" href="img/mountain.png" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/scripts.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">NV</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu"
+            hidden
+          >
+            Menu <span class="menu-icon" aria-hidden="true"></span>
+          </button>
+          <ul class="site-menu list-unstyled" id="site-menu">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="nav/work.html">Work</a></li>
+            <li><a href="nav/about.html">About</a></li>
+            <li><a href="nav/contact.html">Contact</a></li>
+          </ul>
+        </nav>
       </div>
-      <figure class="portrait">
-        <img src="img/portreit.jpeg" width="750" height="751" alt="Portrait of Nick Vostrikov" fetchpriority="high">
-      </figure>
-    </section>
+    </header>
 
-    <section class="section-band" aria-labelledby="featured-title">
-      <div class="shell section-space">
-        <div class="section-heading">
-          <h2 id="featured-title">Featured projects</h2>
-          <a class="text-link" href="nav/work.html">All projects <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="project-grid">
-        <article class="project-card" id="cinemaflix-react">
-          <div class="project-image">
-            <img src="img/react-movie.jpg" width="1280" height="734" alt="Movie posters in the CinemaFlix React catalog" loading="lazy" decoding="async">
+    <main id="main" tabindex="-1">
+      <!-- HERO SECTION -->
+
+      <section class="shell hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="hero-status">
+            <span class="location-dot" aria-hidden="true"></span>
+
+            <p class="eyebrow">Software Developer / Denver, CO</p>
           </div>
-          <div class="project-body">
-            <p class="eyebrow">Full-stack web app</p>
-            <h3>CinemaFlix React</h3>
-            <p>A React client for browsing and searching movies, exploring movie details, and managing your account through the CinemaFlix REST API.</p>
-            <ul class="tags list-unstyled">
-              <li>React</li>
-              <li>Node.js</li>
-              <li>Express</li>
-              <li>MongoDB</li>
-            </ul>
-            <div class="actions">
-              <a class="text-link" href="nav/work.html#cinemaflix-react">Explore project <span aria-hidden="true">→</span><span class="visually-hidden">: CinemaFlix React</span></a>
+
+          <h1 id="hero-title">
+            Building software.
+            <span>Engineering solutions.</span>
+          </h1>
+
+          <p class="hero-headline">
+            Full-stack development, AI and automation.
+          </p>
+
+          <p class="intro">
+            I design and develop software that connects modern interfaces,
+            intelligent systems, backend architecture and practical engineering
+            solutions.
+          </p>
+
+          <div class="actions">
+            <a class="action action-primary" href="#selected-work">
+              Explore my work
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a class="action action-outline" href="nav/about.html">
+              About me
+            </a>
+          </div>
+        </div>
+
+        <!-- DEVELOPER PROFILE -->
+
+        <aside class="hero-panel" aria-labelledby="profile-title">
+          <div class="panel-top">
+            <p class="eyebrow">Developer profile</p>
+            <span class="panel-index" aria-hidden="true"></span>
+          </div>
+
+          <div class="profile-summary">
+            <figure class="portrait">
+              <img
+                src="img/1portreit.jpg"
+                width="750"
+                height="751"
+                alt="Portrait of Nick Vostrikov"
+              />
+            </figure>
+
+            <div>
+              <h2 id="profile-title">Nikita</h2>
+              <p>Software Developer</p>
             </div>
           </div>
-        </article>
-        <article class="project-card" id="meet">
-          <div class="project-image">
-            <img src="img/meet-app.jpg" width="1280" height="756" alt="Meet App city filters and charts summarizing events" loading="lazy" decoding="async">
-          </div>
-          <div class="project-body">
-            <p class="eyebrow">Progressive web app</p>
-            <h3>Meet App</h3>
-            <p>Find upcoming events by city, expand event details, and browse offline. Built with React, the Google Calendar API, and test-driven development.</p>
-            <ul class="tags list-unstyled">
-              <li>React</li>
-              <li>AWS Lambda</li>
-              <li>Recharts</li>
-              <li>Jest</li>
-            </ul>
-            <div class="actions">
-              <a class="text-link" href="nav/work.html#meet">Explore project <span aria-hidden="true">→</span><span class="visually-hidden">: Meet App</span></a>
+
+          <div class="profile-details">
+            <div class="profile-detail">
+              <p class="eyebrow">Focus</p>
+              <strong>AI & Software Engineering</strong>
+            </div>
+
+            <div class="profile-detail">
+              <p class="eyebrow">Development</p>
+              <strong>Full-stack & Desktop Applications</strong>
+            </div>
+
+            <div class="profile-detail">
+              <p class="eyebrow">Location</p>
+              <strong>Denver, Colorado</strong>
+            </div>
+
+            <div class="profile-detail">
+              <p class="eyebrow">Elsewhere</p>
+
+              <a
+                class="text-link"
+                href="https://github.com/nick-vns"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub profile ↗
+              </a>
             </div>
           </div>
-        </article>
-        </div>
-      </div>
-    </section>
+        </aside>
+      </section>
 
-    <section class="shell section-space skills-preview" aria-labelledby="stack-title">
-      <div>
-        <h2 id="stack-title">Tools I build with</h2>
-        <a class="text-link" href="nav/about.html#skills">Explore my skills <span aria-hidden="true">→</span></a>
-      </div>
-      <ul class="tags list-unstyled">
+      <!-- FEATURED PROJECTS -->
+
+      <section
+        class="section-band"
+        id="selected-work"
+        aria-labelledby="featured-title"
+      >
+        <div class="shell section-space">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 / Selected work</p>
+
+              <h2 id="featured-title">Featured projects</h2>
+            </div>
+
+            <a class="text-link" href="nav/work.html"> View all projects ↗ </a>
+          </div>
+
+          <div class="featured-grid">
+            <!-- LOCALMIND -->
+
+            <article class="project-card">
+              <div class="project-cover cover-localmind" aria-hidden="true">
+                <span class="project-number"> PROJECT / 01 </span>
+
+                <span class="project-symbol">LM.</span>
+
+                <span class="project-number"> LOCAL INTELLIGENCE </span>
+              </div>
+
+              <div class="project-body">
+                <p class="eyebrow">Desktop software / AI</p>
+
+                <h3>LocalMind</h3>
+
+                <p>
+                  A private desktop AI application built around local language
+                  models, encrypted storage and personal memory.
+                </p>
+
+                <ul class="tags list-unstyled">
+                  <li>Python</li>
+                  <li>Ollama</li>
+                  <li>Encryption</li>
+                  <li>macOS</li>
+                </ul>
+
+                <div class="actions">
+                  <a class="text-link" href="nav/work.html#localmind">
+                    Explore project ↗
+                    <span class="visually-hidden">: LocalMind</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI ATLAS -->
+
+            <article class="project-card">
+              <div class="project-cover cover-atlas" aria-hidden="true">
+                <span class="project-number"> PROJECT / 02 </span>
+
+                <span class="project-symbol">AI.</span>
+
+                <span class="project-number"> AI DISCOVERY </span>
+              </div>
+
+              <div class="project-body">
+                <p class="eyebrow">Full-stack / AI</p>
+
+                <h3>AI Atlas</h3>
+
+                <p>
+                  A research platform for discovering and comparing AI tools,
+                  capabilities, pricing and implementation options.
+                </p>
+
+                <ul class="tags list-unstyled">
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Supabase</li>
+                </ul>
+
+                <div class="actions">
+                  <a class="text-link" href="nav/work.html#ai-atlas">
+                    Explore project ↗
+                    <span class="visually-hidden">: AI Atlas</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- YOUTUBE AI PLATFORM -->
+
+            <article class="project-card">
+              <div class="project-cover cover-youtube" aria-hidden="true">
+                <span class="project-number"> PROJECT / 03 </span>
+
+                <span class="project-symbol">YT.</span>
+
+                <span class="project-number"> INTELLIGENT ANALYTICS </span>
+              </div>
+
+              <div class="project-body">
+                <p class="eyebrow">AI agents / Analytics</p>
+
+                <h3>YouTube AI Platform</h3>
+
+                <p>
+                  An AI-assisted analytics platform combining creator analytics,
+                  competitor research and evidence-based strategy
+                  recommendations.
+                </p>
+
+                <ul class="tags list-unstyled">
+                  <li>FastAPI</li>
+                  <li>Next.js</li>
+                  <li>PostgreSQL</li>
+                  <li>OpenAI</li>
+                </ul>
+
+                <div class="actions">
+                  <a class="text-link" href="nav/work.html#youtube-ai">
+                    Explore project ↗
+                    <span class="visually-hidden"> : YouTube AI Platform </span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- BLOCKCHAIN -->
+
+            <article class="project-card">
+              <div class="project-cover cover-blockchain" aria-hidden="true">
+                <span class="project-number"> PROJECT / 04 </span>
+
+                <span class="project-symbol">0x.</span>
+
+                <span class="project-number"> BLOCKCHAIN ENGINEERING </span>
+              </div>
+
+              <div class="project-body">
+                <p class="eyebrow">Blockchain / Smart contracts</p>
+
+                <h3>ERC-20 Token Deployment</h3>
+
+                <p>
+                  A blockchain development project focused on smart contracts,
+                  automated testing, network deployment and source verification.
+                </p>
+
+                <ul class="tags list-unstyled">
+                  <li>Solidity</li>
+                  <li>Hardhat</li>
+                  <li>OpenZeppelin</li>
+                  <li>Base</li>
+                </ul>
+
+                <div class="actions">
+                  <a class="text-link" href="nav/work.html#blockchain">
+                    Explore project ↗
+                    <span class="visually-hidden">
+                      : ERC-20 Token Deployment
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNOLOGY STACK -->
+
+      <section
+        class="shell section-space skills-preview"
+        aria-labelledby="stack-title"
+      >
+        <div>
+          <p class="eyebrow">02 / Technologies</p>
+
+          <h2 id="stack-title">Tools I build with.</h2>
+
+          <p class="intro">
+            Technologies used across my projects, from frontend interfaces to
+            backend systems, artificial intelligence and infrastructure.
+          </p>
+
+          <a class="text-link" href="nav/about.html#skills">
+            More about my skills ↗
+          </a>
+        </div>
+
+        <div class="tech-groups">
+          <div class="tech-group">
+            <h3>Frontend</h3>
+
+            <ul class="tags list-unstyled">
+              <li>HTML</li>
+              <li>CSS</li>
               <li>JavaScript</li>
               <li>TypeScript</li>
               <li>React</li>
-              <li>Angular</li>
-              <li>Node.js</li>
-              <li>Express</li>
-              <li>MongoDB</li>
+              <li>Next.js</li>
             </ul>
-    </section>
-  </main>
+          </div>
 
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <div><strong>Nick Vostrikov</strong><span>Developer · Denver, Colorado</span></div>
-      <nav aria-label="Social links">
-        <ul class="social-links list-unstyled">
-          <li><a href="https://github.com/nick-vns" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/nikita-vostrikov-72ab12252/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          <li><a href="https://www.instagram.com/nick_vrk/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
-</body>
+          <div class="tech-group">
+            <h3>Backend & Data</h3>
+
+            <ul class="tags list-unstyled">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+              <li>Supabase</li>
+            </ul>
+          </div>
+
+          <div class="tech-group">
+            <h3>Artificial Intelligence</h3>
+
+            <ul class="tags list-unstyled">
+              <li>OpenAI APIs</li>
+              <li>AI Agents</li>
+              <li>Ollama</li>
+              <li>Local LLMs</li>
+              <li>n8n</li>
+            </ul>
+          </div>
+
+          <div class="tech-group">
+            <h3>Engineering & Infrastructure</h3>
+
+            <ul class="tags list-unstyled">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Docker</li>
+              <li>Linux</li>
+              <li>Solidity</li>
+              <li>Hardhat</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+
+      <section class="shell section-space" aria-labelledby="contact-title">
+        <div class="contact-cta">
+          <div>
+            <p class="eyebrow">03 / Get in touch</p>
+
+            <h2 id="contact-title">Let's build something.</h2>
+
+            <p>
+              Interested in software development, technical collaboration or
+              discussing a new project? Let's connect.
+            </p>
+          </div>
+
+          <div class="actions">
+            <a class="action action-primary" href="nav/contact.html">
+              Get in touch ↗
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <strong>Nikita</strong><span>Developer · Denver, Colorado</span>
+        </div>
+        <nav aria-label="Social links">
+          <ul class="social-links list-unstyled">
+            <li>
+              <a
+                href="https://github.com/nick-vns"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/nikita-vostrikov-72ab12252/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/nick_vrk/?hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>
