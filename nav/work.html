@@ -168,6 +168,23 @@
               local language models through Ollama while keeping conversations
               and personal memory in an encrypted vault.
             </p>
+            <div class="architecture">
+              <h3>System architecture</h3>
+
+              <div class="architecture-root">Python desktop application</div>
+
+              <div class="architecture-branches">
+                <div class="architecture-node">
+                  <strong>Ollama</strong>
+                  <span>Local model inference</span>
+                </div>
+
+                <div class="architecture-node">
+                  <strong>Encrypted vault</strong>
+                  <span>AES-256-GCM / Argon2id</span>
+                </div>
+              </div>
+            </div>
 
             <ul class="case-features list-unstyled">
               <li>Local language model integration</li>
@@ -228,6 +245,24 @@
               implementation requirements.
             </p>
 
+            <div class="architecture">
+              <h3>System architecture</h3>
+
+              <div class="architecture-root">Next.js / TypeScript</div>
+
+              <div class="architecture-branches">
+                <div class="architecture-node">
+                  <strong>Supabase Auth</strong>
+                  <span>Editor authentication</span>
+                </div>
+
+                <div class="architecture-node">
+                  <strong>PostgreSQL</strong>
+                  <span>Catalog and access policies</span>
+                </div>
+              </div>
+            </div>
+
             <ul class="case-features list-unstyled">
               <li>Searchable AI product catalog</li>
               <li>Structured product comparisons</li>
@@ -263,10 +298,13 @@
           id="youtube-ai"
           data-category="ai fullstack"
         >
-          <div class="project-cover cover-youtube" aria-hidden="true">
-            <span class="project-number">PROJECT / 03</span>
-            <span class="project-symbol">YT.</span>
-            <span class="project-number"> DATA & INTELLIGENCE </span>
+          <div class="project-preview">
+            <img
+              src="	../img/projects/youtube-ai-1.png"
+              alt="YouTube AI Platform analytics dashboard"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
 
           <div class="case-content">
@@ -283,6 +321,38 @@
               creator-owned YouTube analytics with public competitor
               intelligence.
             </p>
+
+            <div class="architecture">
+              <h3>System architecture</h3>
+
+              <div class="architecture-root">Next.js frontend</div>
+
+              <div class="architecture-connector" aria-hidden="true">↓</div>
+
+              <div class="architecture-root">FastAPI backend</div>
+
+              <div class="architecture-branches">
+                <div class="architecture-node">
+                  <strong>YouTube APIs</strong>
+                  <span>Analytics and OAuth</span>
+                </div>
+
+                <div class="architecture-node">
+                  <strong>PostgreSQL</strong>
+                  <span>Data and user workspaces</span>
+                </div>
+
+                <div class="architecture-node">
+                  <strong>AI agents</strong>
+                  <span>Analysis and strategy</span>
+                </div>
+
+                <div class="architecture-node">
+                  <strong>n8n</strong>
+                  <span>Orchestration integration</span>
+                </div>
+              </div>
+            </div>
 
             <ul class="case-features list-unstyled">
               <li>YouTube API and OAuth integrations</li>
@@ -309,10 +379,13 @@
         <!-- BLOCKCHAIN -->
 
         <article class="case-study" id="blockchain" data-category="blockchain">
-          <div class="project-cover cover-blockchain" aria-hidden="true">
-            <span class="project-number">PROJECT / 04</span>
-            <span class="project-symbol">0x.</span>
-            <span class="project-number"> SMART CONTRACT ENGINEERING </span>
+          <div class="project-preview">
+            <img
+              src="../img/projects/blockchain-1.png"
+              alt="Deployed ERC-20 smart contract on BaseScan"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
 
           <div class="case-content">
@@ -327,6 +400,28 @@
               implementation, automated testing and public network deployment
               using established Ethereum standards.
             </p>
+
+            <div class="architecture">
+              <h3>Development & deployment</h3>
+
+              <div class="architecture-root">Solidity / OpenZeppelin</div>
+
+              <div class="architecture-connector" aria-hidden="true">↓</div>
+
+              <div class="architecture-root">Hardhat compilation & testing</div>
+
+              <div class="architecture-branches">
+                <div class="architecture-node">
+                  <strong>Base Sepolia</strong>
+                  <span>Testnet deployment</span>
+                </div>
+
+                <div class="architecture-node">
+                  <strong>Base Mainnet</strong>
+                  <span>Production deployment</span>
+                </div>
+              </div>
+            </div>
 
             <ul class="case-features list-unstyled">
               <li>Fixed-supply ERC-20 smart contract</li>
@@ -450,5 +545,28 @@
         </nav>
       </div>
     </footer>
+
+    <dialog
+      class="gallery-dialog"
+      id="gallery-dialog"
+      aria-labelledby="gallery-caption"
+    >
+      <div class="gallery-content">
+        <div class="gallery-header">
+          <p id="gallery-caption">Project screenshot</p>
+
+          <button
+            class="gallery-close"
+            type="button"
+            aria-label="Close screenshot"
+            autofocus
+          >
+            &times;
+          </button>
+        </div>
+
+        <img class="gallery-image" alt="" />
+      </div>
+    </dialog>
   </body>
 </html>

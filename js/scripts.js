@@ -313,7 +313,92 @@ function initializeCopyEmail() {
 }
 
 /* ========================================
-   06. INITIALIZATION
+   06. SCREENSHOT GALLERY
+======================================== */
+
+function initializeGallery() {
+  const dialog = document.getElementById("gallery-dialog");
+
+  if (!dialog || typeof dialog.showModal !== "function") {
+    return;
+  }
+
+  const image = dialog.querySelector(".gallery-image");
+
+  const caption = document.getElementById("gallery-caption");
+
+  const closeButton = dialog.querySelector(".gallery-close");
+
+  const links = document.querySelectorAll(".screenshot-link");
+
+  if (!image || !caption || !closeButton) return;
+
+  let previousFocus = null;
+
+  links.forEach((link) => {
+    link.addEventListener("click", (event) => {
+      // Preserve normal browser shortcuts.
+      if (
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.altKey ||
+        event.button !== 0
+      ) {
+        return;
+      }
+
+      const preview = link.querySelector("img");
+
+      if (!preview) return;
+
+      image.src = link.href;
+      image.alt = preview.alt;
+      caption.textContent = preview.alt || "Project screenshot";
+
+      previousFocus = link;
+
+      try {
+        dialog.showModal();
+      } catch {
+        image.removeAttribute("src");
+        return;
+      }
+
+      event.preventDefault();
+
+      document.body.classList.add("gallery-open");
+
+      closeButton.focus();
+    });
+  });
+
+  closeButton.addEventListener("click", () => {
+    dialog.close();
+  });
+
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
+  });
+
+  dialog.addEventListener("close", () => {
+    document.body.classList.remove("gallery-open");
+
+    image.removeAttribute("src");
+    image.alt = "";
+
+    if (previousFocus?.isConnected) {
+      previousFocus.focus();
+    }
+
+    previousFocus = null;
+  });
+}
+
+/* ========================================
+   07. INITIALIZATION
 ======================================== */
 
 initializeTheme();
@@ -321,3 +406,4 @@ initializeNavigation();
 initializeScrollAnimations();
 initializeProjectFilters();
 initializeCopyEmail();
+initializeGallery();

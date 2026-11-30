@@ -1869,3 +1869,315 @@ ul {
   }
 
 }
+
+/* ========================================
+   25. EXPANDABLE PROJECT PREVIEWS
+======================================== */
+
+.screenshot-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+
+  color: var(--text);
+  cursor: zoom-in;
+  border-radius: var(--radius);
+}
+
+.project-preview .screenshot-link {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+
+.project-preview .screenshot-link img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.preview-expand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+  padding: 8px 14px;
+
+  color: #c7d2fe;
+  background: rgba(165, 180, 252, 0.08);
+  border: 1px solid #464d70;
+  border-radius: 8px;
+
+  font-family: var(--mono);
+  font-size: 11px;
+
+  transition:
+    background var(--transition),
+    border-color var(--transition);
+}
+
+.screenshot-link:hover .preview-expand {
+  background: rgba(165, 180, 252, 0.16);
+  border-color: #a5b4fc;
+}
+
+
+/* ========================================
+   26. SCREENSHOT GALLERIES
+======================================== */
+
+.project-gallery {
+  display: grid;
+  gap: 16px;
+}
+
+.project-gallery h3 {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.gallery-thumbnails .screenshot-link {
+  overflow: hidden;
+  background: var(--background);
+  border: 1px solid var(--border);
+}
+
+.gallery-thumbnails img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #101218;
+  padding: 8px;
+}
+
+.gallery-thumbnails span {
+  display: block;
+  padding: 12px;
+
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.gallery-thumbnails .screenshot-link:hover {
+  border-color: var(--accent);
+}
+
+
+/* ========================================
+   27. SCREENSHOT MODAL
+======================================== */
+
+.gallery-dialog {
+  width: min(1100px, calc(100% - 32px));
+  max-width: 100%;
+  max-height: 94vh;
+
+  margin: auto;
+  padding: 0;
+
+  color: var(--text);
+  background: var(--surface);
+
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius-large);
+
+  box-shadow: 0 24px 100px rgba(0, 0, 0, 0.5);
+
+  overflow: auto;
+}
+
+.gallery-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.gallery-content {
+  padding: clamp(14px, 3vw, 24px);
+}
+
+.gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding-bottom: 18px;
+}
+
+.gallery-header p {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.gallery-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+
+  width: 44px;
+  height: 44px;
+
+  color: var(--text);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.gallery-close:hover {
+  border-color: var(--accent);
+}
+
+.gallery-image {
+  width: 100%;
+  max-height: 75vh;
+
+  object-fit: contain;
+  background: #101218;
+  border-radius: var(--radius);
+}
+
+body.gallery-open {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gallery-dialog[open] {
+    animation: gallery-enter 240ms ease;
+  }
+}
+
+@keyframes gallery-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* ========================================
+   28. TECHNICAL ARCHITECTURE
+======================================== */
+
+.architecture {
+  display: grid;
+  gap: 12px;
+
+  padding: 18px;
+
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.architecture h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.architecture-root {
+  padding: 14px;
+
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.architecture-branches {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.architecture-node {
+  display: grid;
+  align-content: center;
+  gap: 6px;
+
+  padding: 14px 10px;
+  min-width: 0;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.architecture-node strong {
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.architecture-node span {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.architecture-connector {
+  color: var(--accent);
+  text-align: center;
+  font-size: 18px;
+  line-height: 1;
+}
+
+
+/* ========================================
+   29. GALLERY RESPONSIVENESS
+======================================== */
+
+@media (max-width: 639px) {
+
+  .gallery-dialog {
+    width: calc(100% - 20px);
+  }
+
+  .architecture {
+    padding: 12px;
+  }
+
+  .gallery-thumbnails {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-header {
+    gap: 10px;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .architecture-branches {
+    grid-template-columns: 1fr;
+  }
+
+}
