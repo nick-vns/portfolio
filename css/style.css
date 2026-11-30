@@ -273,21 +273,36 @@ ul {
   letter-spacing: -0.02em;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
+.brand-logo {
+  display: block;
 
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
 
-  background: var(--accent-subtle);
-  border: 1px solid var(--accent-border);
+  object-fit: contain;
   border-radius: 10px;
 
-  color: var(--accent);
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 700;
+  transition:
+    transform 250ms ease,
+    opacity 250ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+
+  .brand:hover .brand-logo {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+
+}
+
+@media (max-width: 639px) {
+
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+  }
+
 }
 
 .site-menu {
@@ -1536,70 +1551,6 @@ ul {
 }
 
 /* ========================================
-   18. THEME SYSTEM
-======================================== */
-
-:root {
-  --section-background: #0f1115;
-  --header-background: rgba(11, 13, 16, 0.94);
-  --cover-background: #101218;
-}
-
-:root[data-theme="light"] {
-  color-scheme: light;
-
-  --background: #f5f6fa;
-  --surface: #ffffff;
-  --surface-hover: #eef0f7;
-
-  --border: #daddE5;
-  --control-border: #818899;
-
-  --text: #182032;
-  --muted: #525b6b;
-
-  --accent: #4338ca;
-  --accent-hover: #3730a3;
-  --accent-subtle: rgba(67, 56, 202, 0.07);
-  --accent-border: #b2b5e0;
-
-  --section-background: #eef0f5;
-  --header-background: rgba(245, 246, 250, 0.94);
-}
-
-.section-band {
-  background: var(--section-background);
-}
-
-.site-header {
-  background: var(--header-background);
-}
-
-.project-cover {
-  background:
-    radial-gradient(ellipse at 85% 25%,
-      var(--project-glow, rgba(165, 180, 252, 0.15)),
-      transparent 65%),
-    var(--cover-background);
-}
-
-/* Decorative covers remain dark in both themes. */
-
-.project-cover .project-number {
-  color: #a0a7b5;
-}
-
-:root[data-theme="light"] .location-dot,
-:root[data-theme="light"] .project-status::before {
-  background: #15803d;
-}
-
-:root[data-theme="light"] .project-status.development::before {
-  background: #b45309;
-}
-
-
-/* ========================================
    19. THEME SWITCH AND NAVIGATION
 ======================================== */
 
@@ -1607,41 +1558,6 @@ ul {
   display: flex;
   align-items: center;
   gap: 12px;
-}
-
-.theme-toggle {
-  display: inline-grid;
-  place-items: center;
-
-  width: 44px;
-  height: 44px;
-  flex: none;
-
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-
-  color: var(--text);
-  cursor: pointer;
-
-  transition:
-    background var(--transition),
-    border-color var(--transition),
-    transform var(--transition);
-}
-
-.theme-toggle:hover {
-  border-color: var(--accent);
-  background: var(--surface-hover);
-}
-
-.theme-toggle:active {
-  transform: scale(0.94);
-}
-
-.theme-icon {
-  font-size: 22px;
-  line-height: 1;
 }
 
 .site-menu a {
@@ -1800,10 +1716,6 @@ ul {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .theme-toggle:active {
-    transform: none;
-  }
-
   .scroll-reveal {
     animation: none;
   }
@@ -2178,6 +2090,53 @@ body.gallery-open {
 
   .architecture-branches {
     grid-template-columns: 1fr;
+  }
+
+}
+
+/* ========================================
+   30. NAVIGATION REFINEMENT
+======================================== */
+
+.header-inner {
+  min-height: 72px;
+}
+
+.header-inner nav {
+  gap: 8px;
+}
+
+.site-menu {
+  gap: 6px;
+}
+
+.site-menu a {
+  padding-inline: 20px;
+
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.site-menu a[aria-current="page"] {
+  background: var(--accent-subtle);
+  color: var(--accent);
+}
+
+.site-menu a::after {
+  bottom: 5px;
+  left: 20px;
+  right: 20px;
+}
+
+@media (max-width: 639px) {
+
+  .header-inner {
+    min-height: 64px;
+  }
+
+  .site-menu a {
+    padding-inline: 14px;
   }
 
 }

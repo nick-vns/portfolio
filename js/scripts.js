@@ -1,66 +1,3 @@
-"use strict";
-
-/* ========================================
-   01. THEME CONTROLLER
-======================================== */
-
-function initializeTheme() {
-  const toggle = document.querySelector(".theme-toggle");
-
-  if (!toggle) return;
-
-  const icon = toggle.querySelector(".theme-icon");
-
-  function applyTheme(theme) {
-    const isLight = theme === "light";
-
-    document.documentElement.dataset.theme = theme;
-
-    const label = isLight ? "Switch to dark theme" : "Switch to light theme";
-
-    if (icon) {
-      icon.textContent = isLight ? "☾" : "☀";
-    }
-
-    toggle.setAttribute("aria-label", label);
-    toggle.title = label;
-
-    const themeColor = document.querySelector('meta[name="theme-color"]');
-
-    if (themeColor) {
-      themeColor.content = isLight ? "#f5f6fa" : "#0b0d10";
-    }
-  }
-
-  const currentTheme =
-    document.documentElement.dataset.theme === "light" ? "light" : "dark";
-
-  applyTheme(currentTheme);
-  toggle.hidden = false;
-
-  toggle.addEventListener("click", () => {
-    const nextTheme =
-      document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-
-    applyTheme(nextTheme);
-
-    try {
-      localStorage.setItem("portfolio-theme", nextTheme);
-    } catch {
-      // The theme still works without persistent storage.
-    }
-  });
-
-  window.addEventListener("storage", (event) => {
-    if (
-      event.key === "portfolio-theme" &&
-      ["light", "dark"].includes(event.newValue)
-    ) {
-      applyTheme(event.newValue);
-    }
-  });
-}
-
 /* ========================================
    02. RESPONSIVE NAVIGATION
 ======================================== */
@@ -401,7 +338,6 @@ function initializeGallery() {
    07. INITIALIZATION
 ======================================== */
 
-initializeTheme();
 initializeNavigation();
 initializeScrollAnimations();
 initializeProjectFilters();
