@@ -18,7 +18,6 @@ https://nick-vns.github.io/portfolio/
 ## Features
 
 - Responsive desktop, tablet and mobile layouts.
-- Persistent light and dark themes.
 - Accessible responsive navigation.
 - Scroll-triggered animations.
 - Project category filtering.
@@ -55,8 +54,7 @@ portfolio/
 │   └── style.css
 ├── img/
 ├── js/
-│   ├── scripts.js
-│   └── theme.js
+│   └── scripts.js
 ├── nav/
 │   ├── about.html
 │   ├── contact.html
